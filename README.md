@@ -41,10 +41,7 @@ At its core, Our World™ combines an intelligent AI assistant with user-driven 
 ### Installation
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/our-world.git
-
-# If you have trouble cloning and downloading Node libraries with npm, run:
-npm init -y
+git clone https://github.com/devnmoor/our-world.git
 
 # Navigate to project directory
 cd our-world
@@ -108,5 +105,3 @@ Project Lead: Nora Moor
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-FitVision™ is proprietary software and a trademark of VirtualViz Solutions, Inc. All rights reserved.
